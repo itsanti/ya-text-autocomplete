@@ -1,0 +1,79 @@
+Epoch 1/10 - Train Loss: 6.7687
+Val Loss: 6.1436, ROUGE: 0.1149
+Tweet 1 generated after epoch 1: sometimes i feel like i need a break from wake be you we
+
+Tweet 2 generated after epoch 1: the new technology will change the way we ' re rubber fair
+
+Tweet 3 generated after epoch 1: one of the best ways to start your morning is might is y h
+
+Epoch 2/10 - Train Loss: 6.1153
+Val Loss: 5.9157, ROUGE: 0.1280
+Tweet 1 generated after epoch 2: sometimes i feel like i need a break from maths ! must you
+
+Tweet 2 generated after epoch 2: the new technology will change the way we bad boo territory oh
+
+Tweet 3 generated after epoch 2: one of the best ways to start your morning is going rust eating that
+
+Epoch 3/10 - Train Loss: 5.8971
+Val Loss: 5.8838, ROUGE: 0.1377
+Tweet 1 generated after epoch 3: sometimes i feel like i need a break from working excited ! 2
+
+Tweet 2 generated after epoch 3: the new technology will change the way we are you throat pler
+
+Tweet 3 generated after epoch 3: one of the best ways to start your morning is myself to go giddy
+
+Epoch 4/10 - Train Loss: 5.9173
+Val Loss: 5.8846, ROUGE: 0.1435
+Tweet 1 generated after epoch 4: sometimes i feel like i need a break from home in the put
+
+Tweet 2 generated after epoch 4: the new technology will change the way we ' re hear hehe
+
+Tweet 3 generated after epoch 4: one of the best ways to start your morning is really wouldn ' t
+
+Epoch 5/10 - Train Loss: 5.8738
+Val Loss: 5.9486, ROUGE: 0.1441
+Tweet 1 generated after epoch 5: sometimes i feel like i need a break from out in 100 followers
+
+Tweet 2 generated after epoch 5: the new technology will change the way we 12 dog wait to
+
+Tweet 3 generated after epoch 5: one of the best ways to start your morning is until watch e is
+
+Epoch 6/10 - Train Loss: 5.9419
+Val Loss: 5.9664, ROUGE: 0.1513
+Tweet 1 generated after epoch 6: sometimes i feel like i need a break from my y is wants
+
+Tweet 2 generated after epoch 6: the new technology will change the way we ' re things yeah
+
+Tweet 3 generated after epoch 6: one of the best ways to start your morning is ka on my
+
+Epoch 7/10 - Train Loss: 6.0276
+Val Loss: 6.0336, ROUGE: 0.1526
+Tweet 1 generated after epoch 7: sometimes i feel like i need a break from down ! kk need
+
+Tweet 2 generated after epoch 7: the new technology will change the way we was about back to
+
+Tweet 3 generated after epoch 7: one of the best ways to start your morning is the t the sold
+
+Epoch 8/10 - Train Loss: 6.0794
+Val Loss: 6.1433, ROUGE: 0.1476
+Tweet 1 generated after epoch 8: sometimes i feel like i need a break from a second jon too
+
+Tweet 2 generated after epoch 8: the new technology will change the way we lost my family give
+
+Tweet 3 generated after epoch 8: one of the best ways to start your morning is at least about home
+
+Epoch 9/10 - Train Loss: 6.1279
+Val Loss: 6.1808, ROUGE: 0.1517
+Tweet 1 generated after epoch 9: sometimes i feel like i need a break from you are to g
+
+Tweet 2 generated after epoch 9: the new technology will change the way we quot ; go thanks
+
+Tweet 3 generated after epoch 9: one of the best ways to start your morning is still waiting for america
+
+Epoch 10/10 - Train Loss: 6.1321
+Val Loss: 6.2502, ROUGE: 0.1547
+Tweet 1 generated after epoch 10: sometimes i feel like i need a break from ate the weekend is
+
+Tweet 2 generated after epoch 10: the new technology will change the way we when yay for being
+
+Tweet 3 generated after epoch 10: one of the best ways to start your morning is in 3 ever
